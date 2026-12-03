@@ -5,9 +5,9 @@
 <style>body{background:#0f0f1a;color:#fff;font-family:sans-serif;padding:20px;text-align:center}button{padding:14px;width:100%;background:#7c3aed;color:#fff;border:0;border-radius:12px;font-size:16px;margin:10px 0}input{padding:14px;width:100%;border-radius:12px;margin:10px 0}</style>
 </head>
 <body>
-<h1>Reward Pro 🎁</h1><p style="font-size:18px;font-weight:bold;">🎮 100 Points = 30 Min Xbox Time!</p>
-<p id="status">Connecting...</p>
-<h2>Points: <span id="pts">0</span></h2>
+app.get("/", (req, res) => {
+  res.send("<h1>Reward Pro ⭐</h1><p>Invite friends, watch and earn!</p><p>Your Stars: 0 ⭐</p><p><a href='/balance/mira'>Check Balance</a></p>");
+});
 <input id="name" placeholder="Your Name">
 <button onclick="earn()">Claim +10 Points</button>
 <button onclick="redeem()">Redeem 100 Points</button>
